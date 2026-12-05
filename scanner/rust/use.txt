@@ -1,0 +1,4 @@
+./SXIoTScanner.exe --brt scanneds.txt --workers 50 -out bruted.txt
+
+# timeout بیشتر برای دستگاه‌های کند
+./SXIoTScanner.exe --brt scanneds.txt --workers 100 -out bruted.txt --timeout 5000

@@ -1,0 +1,6 @@
+# go.sum is generated automatically by running:
+#   cd client && go mod tidy
+#
+# You need internet access on your build machine.
+# After running go mod tidy, this file will be populated
+# and go.sum.example can be deleted.

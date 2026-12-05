@@ -1,0 +1,17 @@
+[package]
+name    = "SXIoTScanner"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "SXIoTScanner"
+path = "src/scanner.rs"
+
+[[bin]]
+name = "SXIoTBrute"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+strip     = true
+lto       = true
